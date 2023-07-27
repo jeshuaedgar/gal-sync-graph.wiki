@@ -1,10 +1,10 @@
-# Creating an Azure AD Application
+# Foreword
 
 Should any part of this documentation be outdated/broken, please follow [Microsoft's guide](https://learn.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app#register-an-application) on how to do this.
 
 This wiki page will try to simplify things a lot, using screenshots to make it easier to understand.
 
-# Steps:
+# Creating App registration
 
 1. [Sign in to Azure](https://portal.azure.com/) with an account that has enough permissions to create apps and assign permissions. Usually the default admin account is more than sufficient.
 
@@ -24,22 +24,28 @@ This wiki page will try to simplify things a lot, using screenshots to make it e
 
 ![image](https://github.com/JeshuaEdgar/gal-sync-graph/assets/67895779/669638d2-e810-49ef-9697-65d8846b37ec)
 
-6. Click on New secret, give it a name and click on Add
+# Creating a secret
+
+1. Click on New secret, give it a name and click on Add
 
 ![image](https://github.com/JeshuaEdgar/gal-sync-graph/assets/67895779/048fcc7b-5314-4173-9e53-ad579ca62c0d)
 
-7. Make sure you copy your secret! This will only show once. Forgot your secret? No worries, redo the above steps to create a new secret.
+2. Make sure you copy your secret! This will only show once. Forgot your secret? No worries, redo the above steps to create a new secret.
 
 ![image](https://github.com/JeshuaEdgar/gal-sync-graph/assets/67895779/de031f15-822c-4630-974e-cdf8af9c35ef)
 
-8. Next go to API permissions, click on Add permission, Microsoft Graph and click on Application.
+# Assign API permissions
+
+1. Next go to API permissions, click on Add permission, Microsoft Graph and click on Application.
 
 ![image](https://github.com/JeshuaEdgar/gal-sync-graph/assets/67895779/b4f9d60c-dbf3-4a6a-bf1d-4441c4932473)
 
-9. Check the GitHub repo readme file and add all the permissions that are required.
+2. Check the GitHub repo readme file and add all the permissions that are required.
 
-10. Once you have added all the permissions you will need to consent them. Click Gran admin consent for ... , the click yes.
+3. Once you have added all the permissions you will need to consent them. Click Gran admin consent for ... , the click yes.
 
 ![image](https://github.com/JeshuaEdgar/gal-sync-graph/assets/67895779/da44858c-e144-47dd-a7de-2e68cd766891)
 
-11. You now have registered an application! Make sure you collect the details and store them in a safe location (something like a password manager)
+***
+
+You now have registered an application! Make sure you collect the details and store them in a safe location (something like a password manager)
